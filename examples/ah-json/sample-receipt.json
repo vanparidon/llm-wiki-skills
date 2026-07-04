@@ -1,0 +1,56 @@
+{
+  "data": {
+    "posReceiptDetails": {
+      "id": "sample-receipt-001",
+      "dateTime": "2026-07-03T18:42:00Z",
+      "store": "Sample AH Store",
+      "totalAmount": {
+        "amount": 5.25
+      },
+      "products": [
+        {
+          "product": {
+            "id": "p1",
+            "description": "Bananas",
+            "price": {
+              "amount": 1.50
+            }
+          },
+          "quantity": 2,
+          "amount": {
+            "amount": 3.00
+          }
+        },
+        {
+          "product": {
+            "id": "p2",
+            "description": "Oat milk",
+            "price": {
+              "amount": 2.50
+            }
+          },
+          "quantity": 1,
+          "amount": {
+            "amount": 2.50
+          }
+        }
+      ],
+      "discounts": [
+        {
+          "description": "Sample discount",
+          "amount": {
+            "amount": -0.25
+          }
+        }
+      ],
+      "payments": [
+        {
+          "description": "Card",
+          "amount": {
+            "amount": 5.25
+          }
+        }
+      ]
+    }
+  }
+}

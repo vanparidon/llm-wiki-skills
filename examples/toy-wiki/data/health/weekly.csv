@@ -1,0 +1,2 @@
+iso_week,week_start,week_end,rhr_avg_bpm,hrv_avg_ms,hrv_baseline_ms,sleep_avg_min,deep_avg_min,rem_avg_min,awake_avg_min,exercise_total_min,sessions,st_load_end,lt_load_end,load_ratio_end,load_comment_end,sleep_score_avg,sleep_hr_avg,stress_avg,notes
+2026-W27,2026-06-29,2026-07-05,52,48,50,450,80,90,20,45,1,120,300,0.40,low,82,49,28,fake fixture row
