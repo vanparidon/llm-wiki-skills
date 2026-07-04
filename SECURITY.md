@@ -9,4 +9,4 @@ Before publishing a fork or example output:
 - Treat AH receipt JSON and COROS exports as sensitive personal data.
 - Run a privacy scan for names, local paths, account identifiers, and service-specific secrets.
 
-The AH receipt fetch helper uses unofficial endpoints and reads a short-lived token from the environment. It does not store credentials.
+Public helpers should not mint, store, or transmit credentials. The Instapaper/Kobo skill is a privacy-aware rendering workflow only, and the AH helper imports already-exported JSON only.

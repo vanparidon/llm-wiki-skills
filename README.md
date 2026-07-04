@@ -13,7 +13,7 @@ Core wiki skills:
 - `wiki-lint`: audit broken wikilinks, orphan pages, frontmatter drift, stale claims, and source gaps.
 - `cornell-chaser`: interview the user for active-recall "My Take" bullets.
 - `nightly-wiki-research`: improve exactly one weak concept page or open question per run.
-- `publish-to-instapaper`: send wiki pages to Instapaper for Kobo offline reading.
+- `publish-to-instapaper`: prepare wiki pages for privacy-aware Instapaper/Kobo reading.
 
 Integration skills:
 
@@ -56,9 +56,9 @@ Send the RAG page to my Kobo.
 ## Publishing Notes
 
 - Do not publish private raw captures, health data, receipts, or CSV ledgers.
-- The AH skill is experimental. It is built around exported JSON by default because the private AH API can change.
+- The AH skill is experimental and works from exported JSON only. It does not fetch from AH or handle credentials.
 - The COROS skills assume the user has authorized access to their own data through a connector or export.
-- The Instapaper/Kobo skill sends page bodies to Instapaper, so keep the privacy gate.
+- The Instapaper/Kobo skill does not upload or handle credentials; it keeps the privacy gate before a user-owned publish step.
 - The examples under `examples/toy-wiki/` and `examples/ah-json/` are fake.
 
 ## Install
